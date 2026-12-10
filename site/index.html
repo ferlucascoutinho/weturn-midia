@@ -967,7 +967,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <!-- ============ PRESTADORES ============ -->
 <section class="view" id="v-prestadores" data-v="prestadores">
-  <div class="band dark ph"><div class="wrap"><span class="chipk"><span class="dot"></span>Para prestadores</span><h1>Mais serviço, menos prospecção. Pagamento em dia.</h1><p class="lead">Pintores, eletricistas, encanadores, marceneiros, equipes de limpeza e técnicos de ar-condicionado de Bauru e região: faça parte da rede WeTurn.</p></div></div>
+  <div class="band dark ph"><div class="wrap"><span class="chipk"><span class="dot"></span>Para prestadores</span><h1>Mais serviço, menos prospecção. Repasse rápido.</h1><p class="lead">Pintores, eletricistas, encanadores, marceneiros, equipes de limpeza e técnicos de ar-condicionado de Bauru e região: faça parte da rede WeTurn.</p></div></div>
   <div class="band"><div class="wrap split">
     <div><h2>Por que trabalhar com a WeTurn</h2><div class="ben" id="ben-prest"></div></div>
     <div>
@@ -975,6 +975,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <ol class="steps2" id="steps-prest"></ol>
       <p style="margin-top:28px"><a class="btn b1" href="#cadastro" data-tab="prestador">Quero me cadastrar</a></p>
     </div>
+  </div></div>
+<div class="band"><div class="wrap">
+    <style>.pgal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:24px;scrollbar-width:thin}.pgal img{flex:none;width:min(76vw,360px);height:auto;aspect-ratio:4/5;border-radius:20px;scroll-snap-align:start;box-shadow:0 18px 40px -24px rgba(11,13,20,.55)}</style>
+    <span class="chipk"><span class="dot"></span>O processo em imagens</span>
+    <h2 style="margin-top:14px">Da ordem de serviço ao repasse, em 6 passos</h2>
+    <p class="lead" style="margin-top:10px">Arraste para o lado e veja como funciona entrar na rede WeTurn.</p>
+    <div class="pgal" role="list" aria-label="Como funciona para prestadores">
+      <img role="listitem" src="prestadores/PR-1.jpg" alt="Prestador de serviço em Bauru? O serviço chega até você: exemplo de ordem de serviço de pintura." loading="lazy">
+      <img role="listitem" src="prestadores/PR-2.jpg" alt="Por que fazer parte da rede: serviço chegando, repasse rápido, material pago pelo cliente e mais chamados para quem faz bem." loading="lazy">
+      <img role="listitem" src="prestadores/PR-3.jpg" alt="Como funciona um chamado: chega a ordem, você aceita e agenda, executa e registra com fotos, o cliente paga e você recebe." loading="lazy">
+      <img role="listitem" src="prestadores/PR-4.jpg" alt="Como entrar na rede: cadastro rápido, análise rápida, primeiro serviço já pago e parceria fechada." loading="lazy">
+      <img role="listitem" src="prestadores/PR-5.jpg" alt="Entrar é simples: documentação simples, análise rápida, primeiro serviço pago e repasse rápido." loading="lazy">
+      <img role="listitem" src="prestadores/PR-6.jpg" alt="Bom profissional não precisa correr atrás de serviço. Cadastre-se pelo site." loading="lazy">
+    </div>
+    <p style="margin-top:22px"><a class="btn b1" href="#cadastro" data-tab="prestador">Quero me cadastrar</a></p>
   </div></div>
 </section>
 
@@ -1167,7 +1182,7 @@ const PG=[
 ['inquilinos','Inquilinos','Checklist antes da vistoria e pacotes para entregar o imóvel e recuperar a caução.','key',0],
 ['proprietarios','Proprietários','Imóvel pronto para alugar mais rápido e manutenção sem dor de cabeça.','chart',0],
 ['imobiliarias','Imobiliárias','Parceria com prazo por escrito, painel de acompanhamento e participação na receita.','build',0],
-['prestadores','Prestadores','Chamados com fotos e escopo, pagamento em dia e entrada na rede de profissionais.','users',0],
+['prestadores','Prestadores','Chamados com fotos e escopo, repasse rápido e entrada na rede de profissionais.','users',0],
 ['sobre','Sobre','Quem somos, nossa missão e nossa visão.','heart',0],
 ['contato','Contato','WhatsApp, e-mail e formulário para falar com a gente.','chat',0]
 ];
@@ -1216,7 +1231,7 @@ if(!still&&'IntersectionObserver' in window){const K=[[0,50],[.35,22],[.75,78],[
 
 put('#steps',steps([['Aviso','Avisou a imobiliária que vai sair? Mande o <em>laudo de entrada</em> e fotos de hoje.'],['Pré-vistoria','Comparamos o imóvel com o laudo de entrada, cômodo a cômodo, em até <em>48 horas</em>.'],['Orçamento','Em até <em>24 horas</em>, preço por item com foto. Pix, boleto ou cartão em até 6x.'],['Execução','Pintura, reparos e limpeza em até <em>5 dias</em>, de preferência com o imóvel já vazio.'],['Vistoria de saída','A imobiliária faz a vistoria final. Se apontar algo do nosso serviço, voltamos sem custo.']]));
 put('#steps-imob',steps([['Conversa','Entendemos sua carteira, seus prazos e o sistema que você usa.'],['Piloto','Três serviços com condição especial para você medir prazo e qualidade.'],['Contrato','Tabela de preços fechada, prazos por escrito e participação nos serviços.'],['Rotina','Um WhatsApp dedicado, painel de status e relatório mensal.']]));
-put('#steps-prest',steps([['Cadastro','Envie seus dados, especialidades e fotos de trabalhos.'],['Avaliação','Conferimos referências e fazemos um primeiro serviço teste, pago.'],['Contrato','Preço por serviço, prazos, garantia e código de conduta.'],['Chamados','Você recebe ordens de serviço organizadas e é pago em dia.']]));
+put('#steps-prest',steps([['Cadastro rápido','Pelo site, em poucos minutos: especialidades, regiões e fotos de trabalhos.'],['Análise rápida','A gente confere tudo em até 48h. Documentação simples, sem burocracia.'],['Primeiro serviço, já pago','Um chamado teste, acompanhado de perto pela WeTurn.'],['Parceria fechada','Preços, prazos e combinados claros, por escrito. Daí em diante, os chamados chegam até você.']]));
 
 const SV=[['roller','Pintura'],['bolt','Elétrica'],['drop','Hidráulica'],['hinge','Portas e armários'],['lock','Fechaduras'],['air','Limpeza de ar-condicionado'],['wall','Gesso e alvenaria leve'],['broom','Limpeza pós-obra']];
 const chip=(c,j)=>`<span class="svc">${tile(c[0],j%3===1)}${c[1]}</span>`;
@@ -1273,7 +1288,7 @@ $('#clist').addEventListener('change',()=>{const n=document.querySelectorAll('#c
 const ben=(a,ico)=>a.map((b,j)=>`<div>${tile(b[2],j%2)}<h3>${b[0]}</h3><p>${b[1]}</p></div>`).join('');
 put('#ben-prop',ben([['Menos dias vazio','Imóvel pronto em 5 a 7 dias, com fotos para o anúncio.','clock'],['Um contato só','Pintura, elétrica, hidráulica e limpeza coordenadas por nós.','chat'],['Tudo aprovado por você','Orçamento com fotos e valores antes de qualquer serviço.','check'],['Histórico do imóvel','Cada serviço fica registrado com data, foto e garantia.','camera']]));
 put('#ben-imob',ben([['Prazo por escrito','Orçamento em 24 h e entrega em até 5 dias.','clock'],['Participação na receita','Sua imobiliária recebe um percentual dos serviços da carteira.','coin'],['Menos atrito','O inquilino recebe preço claro e a opção de escolher.','heart'],['Relatório mensal','Prazos, custos e satisfação de cada imóvel.','chart']]));
-put('#ben-prest',ben([['Sem prospecção','Os chamados chegam até você, já com fotos e escopo.','chat'],['Pagamento em dia','Repasse combinado, sem inadimplência do cliente.','coin'],['Material e agenda','Compras e horários organizados pela WeTurn.','clock'],['Crescimento','Bons profissionais recebem mais chamados e prioridade.','chart']]));
+put('#ben-prest',ben([['Serviço chegando, sem correria','Ordem de serviço com endereço, fotos e escopo. Você só executa.','chat'],['Repasse rápido','O cliente pagou, a gente repassa sem enrolação.','coin'],['Sem tirar do bolso','O material é pago pelo cliente antes de começar.','shield'],['Quem faz bem, recebe mais','Boa avaliação dá prioridade nos próximos chamados.','chart']]));
 put('#dash-rows',[['Rua Azarias Leite, apto 32','Check-out · pré-vistoria hoje','Orçando','p1'],['Av. Nações Unidas, casa','Check-in · pintura em andamento','Dia 3 de 5','p2'],['Jardim Estoril, apto 11','Check-out · vistoria de saída aprovada','Entregue','p3']].map(r=>`<div class="row"><b>${r[0]}</b><small>${r[1]}</small><span class="pillx ${r[3]}">${r[2]}</span></div>`).join(''));
 
 put('#vals',[['Transparência','Preço tabelado, foto de cada item e nenhum custo escondido.','camera'],['Pontualidade','Prazo combinado é promessa cumprida.','clock'],['Cuidado','Cada imóvel é o lar de alguém, antes e depois de nós.','heart'],['Parceria justa','Inquilino, proprietário, imobiliária e prestador ganham juntos.','users'],['Tecnologia com gente','Usamos tecnologia para dar tempo e tranquilidade às pessoas.','spark'],['Excelência simples','Fazer bem feito, de primeira, sem complicar.','check']].map((v,j)=>`<div>${tile(v[2],j%3===2)}<h3>${v[0]}</h3><p>${v[1]}</p></div>`).join(''));
